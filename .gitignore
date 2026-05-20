@@ -282,6 +282,12 @@ ServiceFabricBackup/
 *.ldf
 *.ndf
 
+# Python Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
 # Business Intelligence projects
 *.rdl.data
 *.bim.layout
